@@ -47,3 +47,29 @@ _Avoid_: Event, item, activity (for the general case)
 **Choice**:
 An entry holding two or more ideas until a planner picks one.
 _Avoid_: Poll, option, alternative
+
+**What's left**:
+Everything on a trip still to settle or do: undecided choices, unbooked entries, empty slots and unfinished to-dos.
+_Avoid_: Dashboard, checklist
+
+### Lists
+
+**To-do**:
+Something to get done for a trip, with an optional due date. An entry that needs booking is also a to-do until it is booked.
+_Avoid_: Task, action item
+
+**Packing item**:
+Something to bring. It is either shared, so one traveler brings it for the group, or for everyone, so each traveler brings their own.
+_Avoid_: Gear, supplies
+
+**Grocery item**:
+Something to buy for a trip's meals or for the group, with an amount written as free text.
+_Avoid_: Shopping item, ingredient (that belongs to a recipe or meal)
+
+**Claim**:
+One traveler taking responsibility for a list item. An item has at most one claim.
+_Avoid_: Assignment, sign-up
+
+**Recipe**:
+A dish's ingredients, servings and steps. A saved recipe can be reused on any trip; a trip's recipe is that trip's own copy.
+_Avoid_: Meal (that is an entry, which can have several recipes)
